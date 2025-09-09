@@ -1,0 +1,4 @@
+Contact: mailto:echo@hackclub.com
+Contact: https://security.hackclub.com/
+Expires: 2030-01-01T17:00:00.000Z
+Preferred-Languages: en
