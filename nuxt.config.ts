@@ -9,4 +9,13 @@ export default defineNuxtConfig({
       tailwindcss(),
     ],
   },
+  app: {
+    head: {
+      htmlAttrs: { lang: 'en' },
+      title: 'Hackatime',
+      meta: [
+        { name: 'description', content: 'Hackatime - Time tracking for developers' },
+      ],
+    },
+  },
 });
