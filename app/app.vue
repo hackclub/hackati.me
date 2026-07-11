@@ -3,9 +3,10 @@
 </template>
 
 <script setup>
-  const route = useRoute()
-  
+  const route = useRoute();
+
   if (process.client) {
-    window.location.href = `https://hackatime.hackclub.com/@${route.path.startsWith('/') ? route.path.slice(1) : route.path}`
+    const path = route.path.replace(/^\//, '')
+    window.location.href = path ? `https://hackatime.hackclub.com/@${path}` : 'https://hackatime.hackclub.com'
   }
 </script>
